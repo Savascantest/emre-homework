@@ -3,31 +3,35 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="A calm, self-paced English revision studio.">
+  <meta name="description" content="A self-paced English revision studio.">
   <title>Conversation English Studio</title>
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <a class="skip" href="#lesson">Skip to lesson</a>
-  <header class="hero">
-    <p class="eyebrow">SELF-PACED ENGLISH PRACTICE</p>
-    <h1>Conversation English Studio</h1>
-    <p class="lede">A focused revision space for clear, everyday English — with a little room to stretch.</p>
-    <nav aria-label="Lesson navigation"><a href="#grammar">Grammar</a><a href="#vocabulary">Vocabulary</a><a href="#listening">Listening</a><a href="#reading">Reading</a><a href="#dialogue">Dialogue</a></nav>
+  <a class="skip" href="#activity-panel">Skip to activity</a>
+  <header class="masthead">
+    <div class="brand-mark" aria-hidden="true">C</div>
+    <div><p class="eyebrow">ENGLISH PRACTICE STUDIO</p><h1>Conversation English</h1></div>
+    <p class="masthead-note">A calm place to notice, try, and return to useful English.</p>
   </header>
-  <main id="lesson" tabindex="-1">
-    <section class="archive panel" aria-labelledby="archive-title">
-      <div><p class="eyebrow">LESSON ARCHIVE</p><h2 id="archive-title">Choose a pack</h2></div>
-      <div id="archive-list" class="archive-list" aria-label="Available lesson packs"></div>
+  <main>
+    <section class="lesson-deck" aria-labelledby="lesson-title">
+      <div class="deck-orb orb-one" aria-hidden="true"></div><div class="deck-orb orb-two" aria-hidden="true"></div>
+      <div class="lesson-copy"><p class="eyebrow">CURRENT LESSON</p><h2 id="lesson-title">Loading lesson…</h2><p id="lesson-subtitle"></p></div>
+      <div class="lesson-nav" aria-label="Lesson navigation"><button type="button" id="previous-pack" aria-label="Previous lesson">← Previous</button><button type="button" id="next-pack" aria-label="Next lesson">Next →</button></div>
+      <div id="archive-list" class="lesson-picker" aria-label="Lesson archive"></div>
     </section>
-    <section class="intro panel" id="pack-intro"></section>
-    <section id="grammar" class="panel"></section>
-    <section id="vocabulary" class="panel"></section>
-    <section id="listening" class="panel"></section>
-    <section id="reading" class="panel"></section>
-    <section id="dialogue" class="panel"></section>
+    <section class="lesson-overview" id="pack-intro" aria-live="polite"></section>
+    <div class="activity-tabs" role="tablist" aria-label="Lesson activities">
+      <button type="button" role="tab" data-activity="grammar" aria-controls="activity-panel">Grammar</button>
+      <button type="button" role="tab" data-activity="vocabulary" aria-controls="activity-panel">Vocabulary</button>
+      <button type="button" role="tab" data-activity="listening" aria-controls="activity-panel">Listening</button>
+      <button type="button" role="tab" data-activity="reading" aria-controls="activity-panel">Reading</button>
+      <button type="button" role="tab" data-activity="dialogue" aria-controls="activity-panel">Dialogue</button>
+    </div>
+    <section id="activity-panel" class="activity-panel" role="tabpanel" tabindex="-1" aria-live="polite"></section>
   </main>
-  <footer><p>Learn at your pace. Your answers stay in this browser until you refresh.</p></footer>
+  <footer><span class="footer-star" aria-hidden="true">✦</span> Work at your own pace. Your answers stay in this browser until you refresh.</footer>
   <script src="content/lesson-2026-12-16.js"></script>
   <script src="app.js"></script>
 </body>
