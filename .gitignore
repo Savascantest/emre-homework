@@ -1,0 +1,6 @@
+# Private teaching evidence must never be committed.
+*.sqlite
+*.db
+*.csv
+*.jsonl
+private/
