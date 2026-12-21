@@ -9,7 +9,7 @@ window.LESSON_PACKS = [{
       ["Typical / regular", "Use the present simple for habits, routines, facts and things that are generally true. “I usually take the metro.” / “This course starts at nine.”"],
       ["Happening now / around now", "Use the present continuous for an action in progress or a current project. “I’m waiting for the bus.” / “We’re preparing a short presentation this week.”"],
       ["Temporary", "The continuous often makes a situation sound limited in time. “She’s staying with a friend this month.” Compare: “She lives in Ankara.”"],
-      ["Stative or action?", "Want and know normally describe states: “I want a quieter place”; “I know that speaker.” Think is an action for an opinion/mental activity (“I’m thinking about it”) but a state for an opinion (“I think it’s useful”). Have can mean possession (“I have a laptop”) or activity (“I’m having lunch”). Look can mean appearance (“You look tired”) or deliberate action (“She’s looking at the map”)."]
+      ["Stative or action?", "Want and know normally describe states: “I want a quieter place”; “I know that speaker.” Use “I think it’s useful” to give an opinion. Use “I’m thinking about it” when you are actively considering something. Have can mean possession (“I have a laptop”) or activity (“I’m having lunch”). Look can mean appearance (“You look tired”) or deliberate action (“She’s looking at the map”)."]
     ],
     questions: [
       {q:"This month, Lara ___ with her aunt while her flat is repaired.", choices:["stays","is staying","stay"], a:1, why:"It is a temporary arrangement, so “is staying” is the natural choice."},
@@ -29,7 +29,7 @@ window.LESSON_PACKS = [{
     ],
     questions:[
       {q:"Choose the most natural completion: “In the video call, he came across ___ friendly and prepared.”",choices:["as","for","with"],a:0,why:"We say “come across as + adjective/noun.”"},
-      {q:"Optional stretch: “The research team is looking ___ ways to reduce travel time.”",choices:["at","into","on"],a:1,why:"“Look into” means investigate."}
+      {q:"Optional stretch: The team will ___ whether shorter sessions improve attendance.",choices:["look after","look into","look up to"],a:1,why:"Here, “look into” means investigate."}
     ]
   },
   listening: {
@@ -39,7 +39,7 @@ window.LESSON_PACKS = [{
     questions:[
       {q:"Why is Noor taking the bus this week?",choices:["Her workplace moved","Her bike is being repaired","She dislikes cycling"],a:1,why:"The speaker says the bike is at the repair shop."},
       {q:"What is Noor’s opinion about conferences?",choices:["They are useful when people can talk meaningfully","They should only have presentations","They are always too long"],a:0,why:"This is a stated opinion: “I think conferences are useful when…”"},
-      {q:"Challenge: Which activity is Noor trying for the first time?",choices:["Cycling","Climbing","Public speaking"],a:1,why:"The speaker is “trying a beginners’ climbing class.”"}
+      {q:"Challenge: Which activity is Noor trying after work?",choices:["Cycling","Climbing","Public speaking"],a:1,why:"The speaker is “trying a beginners’ climbing class.”"}
     ]
   },
   reading: {
