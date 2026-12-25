@@ -115,4 +115,87 @@ window.LESSON_PACKS = [{
     {role:"Jordan",line:"If you miss a day, what small change could you make instead of giving up?",hint:"Use “If I miss a day, I’ll …” and add one practical idea."},
     {role:"You",line:"Optional challenge: ask Jordan a follow-up question about a habit they want to cut down on or build.",hint:"Your answer is for practice; there is no automatic score."}
   ]
+}, {
+  id: "2026-12-25",
+  date: "25 December 2026",
+  title: "Future choices, healthier routines",
+  subtitle: "Future expressions and wellness vocabulary",
+  overview: "Use this pack to practise future choices in ordinary plans, appointments, timetables and predictions. Notice how wellbeing vocabulary can make a plan practical. There is no timer and no score: work at your own pace and revisit any useful section.",
+  grammar: {
+    title: "Future expressions in real life",
+    rules: [],
+    questions: [
+      {q:"Your phone rings during a walk. You say: “I ___ you back after my walk.”",choices:["will call","am calling","call"],a:0,correctOnly:true,why:"Use “will” for a decision or promise made at the moment of speaking."},
+      {q:"A colleague looks exhausted. You say: “I ___ the notes so you can rest.”",choices:["will send","am going to send","send"],a:0,correctOnly:true,why:"An offer made now commonly uses “will”."},
+      {q:"The coach asks who can bring water. You say: “I ___ a bottle.”",choices:["will bring","am bringing","bring"],a:0,correctOnly:true,why:"Use “will” for an immediate volunteered action."},
+      {q:"Marta has bought vegetables and planned all her meals. She ___ a balanced dinner tonight.",choices:["is going to cook","will cook","cooks"],a:0,correctOnly:true,why:"Use “be going to” for an intention supported by an existing plan or preparation."},
+      {q:"The sky is dark and windy; it ___ before the outdoor class.",choices:["is going to rain","will rain","rains"],a:0,correctOnly:true,why:"Use “be going to” for a prediction based on present evidence."},
+      {q:"Leo has joined a training group and set a goal. He ___ three times a week.",choices:["is going to train","will train","trains"],a:0,correctOnly:true,why:"The joining and goal show a prior intention: “is going to train”."},
+      {q:"I ___ the nutritionist at six tomorrow; it is in my calendar.",choices:["am meeting","will meet","meet"],a:0,correctOnly:true,why:"Use the present continuous for a personal arrangement already organised."},
+      {q:"We ___ a relaxation class on Wednesday — the places are booked.",choices:["are attending","will attend","attend"],a:0,correctOnly:true,why:"A booked arrangement uses the present continuous."},
+      {q:"Nora ___ a new activity with a friend this weekend; they agreed yesterday.",choices:["is trying","will try","tries"],a:0,correctOnly:true,why:"The present continuous can describe a fixed personal plan."},
+      {q:"The wellness workshop ___ at nine on Saturday, according to the programme.",choices:["starts","is starting","will start"],a:0,correctOnly:true,why:"Use the present simple for an official timetable or programme."},
+      {q:"The bus to the nature centre ___ at 8:15 tomorrow.",choices:["leaves","is leaving","will leave"],a:0,correctOnly:true,why:"Transport schedules normally use the present simple."},
+      {q:"Challenge: The gym ___ at seven tomorrow, as usual.",choices:["opens","is opening","will open"],a:0,correctOnly:true,why:"A regular opening time is a timetable fact, so use the present simple."}
+    ]
+  },
+  vocabulary: {
+    title: "Wellness vocabulary for practical plans",
+    cards: [
+      ["activity","something you do for enjoyment, health, or a purpose: “Walking is a simple activity.”"],
+      ["be aware of","notice and understand something: “Be aware of how stress affects your sleep.”"],
+      ["behavior","the way someone acts: “Small behavior changes can be easier to continue.”"],
+      ["belief","an idea you think is true: “Her belief is that a plan should be realistic.”"],
+      ["challenge","something difficult that needs effort: “Starting a new routine can be a challenge.”"],
+      ["commitment","a promise to keep doing something: “A short daily commitment is often manageable.”"],
+      ["nature","the natural world: “Time in nature can feel calming.”"],
+      ["experience","something you do or live through: “The class was a positive experience.”"],
+      ["exercise","physical activity for health: “Swimming is good exercise.”"],
+      ["goal","something you want to achieve: “Her goal is to sleep more regularly.”"],
+      ["nutrition","food and how it affects health: “Good nutrition supports training.”"],
+      ["relaxation","rest that helps your body or mind feel calm: “He makes time for relaxation.”"],
+      ["stress","pressure or worry that can affect wellbeing: “Too much stress can make focus difficult.”"],
+      ["solution","an answer to a problem: “Preparing lunch is one solution.”"],
+      ["training","planned practice to improve a skill or fitness: “She is starting strength training.”"],
+      ["opportunity","a useful chance to do something: “The weekend is an opportunity to reset.”"],
+      ["positive","helpful, hopeful, or good: “A positive habit can begin with one small step.”"],
+      ["wellness","overall physical and mental health: “Wellness includes rest, food, and movement.”"],
+      ["balanced diet","a way of eating with a healthy variety of foods: “A balanced diet does not need to be complicated.”"],
+      ["cut down on","use or do less of something: “I’m cutting down on late-night scrolling.”"],
+      ["mental health","how well your mind and emotions are functioning: “A routine can support mental health.”"],
+      ["habit","an action you do regularly: “Drinking water after waking up can become a habit.”"]
+    ],
+    questions: [
+      {q:"Choose the most natural completion: “A short walk is a positive ___ for my mental health.”",choices:["activity","belief","solution"],a:0,why:"An “activity” is something you do; a walk is a type of activity."},
+      {q:"Choose the most natural completion: “I’m going to cut down ___ sugary drinks this week.”",choices:["on","at","to"],a:0,why:"The phrase is “cut down on + noun / -ing.”"},
+      {q:"Optional stretch: “The programme starts at ten, so it is a good ___ to try a new training class.”",choices:["opportunity","behavior","nature"],a:0,why:"An “opportunity” is a useful chance to do something."}
+    ]
+  },
+  listening: {
+    title:"A weekend wellness plan",
+    text:"This Saturday, I’m joining a small training group in the park. The session starts at ten, so I’m meeting my friend at the gate at quarter to ten. I’m going to take water and a fruit snack because the forecast says it will be warm. My goal is simple: I’ll try the class once and then decide whether it fits my routine. I want to be more aware of my stress, so I’m also going to cut down on late screens this week.",
+    note:"Play uses your browser’s built-in voice if it is available. No audio or recording is uploaded. The full text is here as a transcript and as a fallback.",
+    questions:[
+      {q:"Why is the speaker meeting a friend at quarter to ten?",choices:["The park opens then","The training session starts at ten","They are buying a fruit snack"],a:1,why:"The speaker says the session starts at ten."},
+      {q:"Why is the speaker going to take water?",choices:["The forecast suggests warm weather","The friend forgot a bottle","The class requires a balanced diet"],a:0,why:"The decision is based on the forecast being warm."},
+      {q:"Challenge: What is the speaker planning to cut down on?",choices:["Late screens","Exercise","Fruit snacks"],a:0,why:"The speaker plans to reduce late screens to be more aware of stress."}
+    ]
+  },
+  reading: {
+    title:"A realistic goal",
+    text:"Arin wants to improve wellness without creating a stressful schedule. Next month, a community centre starts a short nutrition course, and Arin is attending the first session with a neighbour. They are going to discuss a balanced diet, relaxation, and small ways to be aware of daily behavior. Arin’s goal is not to change everything at once. Instead, he will prepare lunch the night before on two days each week. The plan may look simple, but it gives him an opportunity to notice what works. If a day is busy, he will choose a smaller solution rather than give up the habit.",
+    questions:[
+      {q:"What is Arin’s main goal?",choices:["To change every part of his routine quickly","To make a realistic improvement without extra stress","To become a nutrition teacher"],a:1,why:"He wants a manageable plan, not an extreme schedule."},
+      {q:"Why is Arin attending the first course session?",choices:["It is a fixed personal arrangement","He has already completed the course","The course ended last month"],a:0,why:"The text says he is attending with a neighbour, which shows an organised arrangement."},
+      {q:"Challenge: What will Arin do on a busy day?",choices:["Give up the habit","Choose a smaller solution","Add more training"],a:1,why:"He will make the plan smaller instead of stopping it."}
+    ]
+  },
+  dialogueTitle:"A future wellness plan",
+  dialogueIntro:"Write, say, or rehearse each turn. Choose practical ideas that could fit a normal week; there is no automatic score.",
+  dialogue: [
+    {role:"You",line:"You are planning a small wellbeing change for next week. Say what you are going to do and give one reason.",hint:"Useful frame: “I’m going to … because …”"},
+    {role:"Jordan",line:"That sounds possible. Is anything already arranged in your calendar?",hint:"Try the present continuous: “I’m meeting …” or “I’m attending …”"},
+    {role:"Jordan",line:"The class timetable is clear. What starts, leaves, or opens at a particular time?",hint:"Use the present simple for a timetable: “It starts at …”"},
+    {role:"You",line:"Optional challenge: make one offer that supports a friend’s wellness goal.",hint:"Try “I’ll …” for an offer or decision you make now."}
+  ]
 }];
