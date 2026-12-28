@@ -68,5 +68,32 @@
     {prompt:'The community class is on the timetable. What time does it start?', options:['It starts at six.','It starts at half past six.','It starts at seven.'], reply:'Great, we can plan around that time.'},
     {prompt:'I forgot my water bottle. Can you help?', options:['I’ll lend you mine.','I’ll help you find some water.','I’ll bring an extra one next time.'], reply:'Thanks! Let’s see how our plans work during the week.'}
   ];
+  // The original chat stays available for displaying progress saved before this update.
+  p.conversations = [
+    {id:'check-in',title:'A wellness check-in',turns:[
+      {prompt:'I’d like to make one small change next week. What are you planning to try?',options:['I’m going to take a short walk after lunch.','I going to take a short walk after lunch.','I’m going taking a short walk after lunch.'],a:0,why:'Use am going to + the base verb for an existing intention.',reply:'That sounds manageable. A short break might be nice for you.'},
+      {prompt:'Have you arranged to do anything with someone?',options:['I meeting a friend in the park on Tuesday.','I’m meeting a friend in the park on Tuesday.','I am meet a friend in the park on Tuesday.'],a:1,why:'Use am + verb-ing for this arranged meeting.',reply:'Lovely. It’s often easier to make time when someone is joining you.'},
+      {prompt:'There’s a free class after that. What time does it start?',options:['It start at six.','It is start at six.','It starts at six.'],a:2,why:'A timetable uses the present simple: it starts.',reply:'Perfect, we have time to get there after the walk.'},
+      {prompt:'Oh, I’ve forgotten my water bottle. Could you help?',options:['I’ll lend you mine.','I’ll lending you mine.','I will to lend you mine.'],a:0,why:'Use will + the base verb for an offer made now.',reply:'Thanks! I’ll bring an extra one next time.'}
+    ]},
+    {id:'class',title:'At the community centre',turns:[
+      {prompt:'Are you free on Saturday? I found a beginner yoga class.',options:['I going to check my calendar.','I’ll check my calendar now.','I will checking my calendar now.'],a:1,why:'A decision made now can use will + the base verb.',reply:'Great. It’s meant to be a relaxed class, so there’s no pressure.'},
+      {prompt:'The centre has posted the timetable. When does the class start?',options:['It starting at ten.','It start at ten.','It starts at ten.'],a:2,why:'Use the present simple for a scheduled time: it starts.',reply:'Ten works for me. We can meet a little earlier.'},
+      {prompt:'Have you made any plans with Maya yet?',options:['Yes, I’m meeting her outside at quarter to ten.','Yes, I meeting her outside at quarter to ten.','Yes, I am meet her outside at quarter to ten.'],a:0,why:'An arranged meeting can use am meeting.',reply:'I’ll meet you both there, then.'},
+      {prompt:'Do you need to bring anything?',options:['I’m going bring a mat.','I’m going to bringing a mat.','I’m going to bring a mat.'],a:2,why:'The form is be going to + base verb: bring.',reply:'Good idea. I’ll bring one too.'}
+    ]},
+    {id:'lunch',title:'Planning lunch',turns:[
+      {prompt:'You look busy tomorrow. What’s your plan for lunch?',options:['I’m going prepare it tonight.','I’m going to prepare it tonight.','I going to preparing it tonight.'],a:1,why:'An intention uses am going to + base verb.',reply:'That should make tomorrow a little easier.'},
+      {prompt:'Do you already have plans to shop with anyone?',options:['Yes, I’m meeting my neighbour after work.','Yes, I meeting my neighbour after work.','Yes, I am meet my neighbour after work.'],a:0,why:'Use am meeting for an arrangement with another person.',reply:'Nice. You could choose a few things for both of your lunches.'},
+      {prompt:'Do you know when the market closes?',options:['It close at seven, according to the sign.','It closing at seven, according to the sign.','It closes at seven, according to the sign.'],a:2,why:'Use the present simple for the posted closing time.',reply:'Then we should have plenty of time.'},
+      {prompt:'I don’t have a shopping bag with me.',options:['I’ll to carry the vegetables.','I’ll carry the vegetables for you.','I will carrying the vegetables for you.'],a:1,why:'For an offer made now, use will + base verb.',reply:'Thanks, that’s kind of you.'}
+    ]},
+    {id:'rest',title:'A calmer evening',turns:[
+      {prompt:'You mentioned you wanted a calmer evening. Have you thought of a first step?',options:['I’m going to put my phone away after dinner.','I going to put my phone away after dinner.','I’m going putting my phone away after dinner.'],a:0,why:'Use be going to + the base verb for a prior intention.',reply:'That sounds like a good way to make room for a break.'},
+      {prompt:'Are you doing anything with your sister this week?',options:['We meeting for a walk on Thursday.','We are meet for a walk on Thursday.','We’re meeting for a walk on Thursday.'],a:2,why:'Use are meeting for the arranged walk.',reply:'A walk together sounds relaxing.'},
+      {prompt:'You said you’re taking the bus home. What does the timetable say?',options:['The last bus leaves at nine.','The last bus leave at nine.','The last bus is leave at nine.'],a:0,why:'A transport timetable uses the present simple: the bus leaves.',reply:'Good to know. We can keep an eye on the time.'},
+      {prompt:'I’m worried I’ll forget. Could you remind me about the bus?',options:['I’ll reminding you before nine.','I’ll remind you before nine.','I will to remind you before nine.'],a:1,why:'An offer or promise made now uses will + the base verb.',reply:'Thanks! Then I can relax and enjoy the evening.'}
+    ]}
+  ];
   p.writing = {title:'Plan a healthier week', situation:'A friend wants to make a small, realistic change to their routine and has asked you about your plans.', task:'Write 120–180 words. Describe a wellness goal, explain why it matters, mention one arrangement and one scheduled event, and offer your friend practical support. Explain what you will do if the week becomes busy.', help:'You can use: I’m going to …; I’m meeting …; the class starts …; I’ll …; balanced diet; stress; habit; opportunity; cut down on.'};
 })();
