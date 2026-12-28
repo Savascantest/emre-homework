@@ -123,7 +123,12 @@ window.LESSON_PACKS = [{
   overview: "Use this pack to practise future choices in ordinary plans, appointments, timetables and predictions. Notice how wellbeing vocabulary can make a plan practical. There is no timer and no score: work at your own pace and revisit any useful section.",
   grammar: {
     title: "Future expressions in real life",
-    rules: [],
+    rules: [
+      ["Will + base verb", "<p>Use will for a decision, offer, or promise made as you speak. It can also express a prediction based on an opinion. Negative: won’t + base verb.</p><p><em>The phone is ringing. I’ll answer it.</em> · <em>I think the class will be useful.</em></p>"],
+      ["Be going to + base verb", "<p>Use am, is, or are going to for an intention decided before speaking, or a prediction based on evidence you can see now.</p><p><em>I’m going to prepare lunch tonight.</em> · <em>Look at those clouds: it’s going to rain.</em></p>"],
+      ["Present continuous", "<p>Use am, is, or are + verb-ing for a future arrangement, often involving another person, a booking, or a time and place.</p><p><em>I’m meeting my friend at the pool tomorrow.</em></p>"],
+      ["Present simple", "<p>Use the present simple for a scheduled event on an official timetable or programme, even when it happens in the future.</p><p><em>The train leaves at eight tomorrow.</em></p><p>More than one future form may be natural in conversation. The situations below give a reason to choose the form being practised.</p>"]
+    ],
     questions: [
       {q:"Your phone rings during a walk. You say: “I ___ you back after my walk.”",choices:["will call","am calling","call"],a:0,correctOnly:true,why:"Use “will” for a decision or promise made at the moment of speaking."},
       {q:"A colleague looks exhausted. You say: “I ___ the notes so you can rest.”",choices:["will send","am going to send","send"],a:0,correctOnly:true,why:"An offer made now commonly uses “will”."},
